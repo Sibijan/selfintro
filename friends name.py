@@ -1,0 +1,6 @@
+print("Friends names")
+print("sasikumar marimuthu")
+print("maari selvan")
+print("monic blade")
+print("manoj ramachandran")
+print("mbappe")
