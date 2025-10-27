@@ -1,0 +1,8 @@
+print("my 10th mark is 407")
+print("my 12th mark is 378")
+print("my college cgp :72.5%")
+print("my name is :sibijan")
+print("im from kanniyakumari")
+print("i've completed my masters degree of computer application from nehru college ")
+print("my father name is sibi")
+print("my mother name is suja")
